@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>عن المطور — مرتضى صلاح</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#f6f8fb;--card:#ffffff;--accent:#2e86de;--muted:#6b7280}
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:'Cairo',system-ui,Arial;background:var(--bg);color:#1f2937}
+    .wrap{max-width:820px;margin:28px auto;padding:20px}
+    .topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
+    .back{background:var(--accent);color:#fff;padding:10px 16px;border-radius:10px;text-decoration:none;box-shadow:0 6px 18px rgba(46,134,222,.18);font-weight:600}
+    .lang-btn{background:#fff;border:1px solid #e6e9ef;padding:8px 10px;border-radius:8px;cursor:pointer}
+    .card{background:var(--card);border-radius:18px;padding:34px;box-shadow:0 10px 30px rgba(2,6,23,.06)}
+    .title{font-size:34px;font-weight:700;margin:2px 0 18px;color:#243746}
+    .profile{display:flex;gap:22px;align-items:center;margin-bottom:18px}
+    .avatar{width:110px;height:110px;border-radius:16px;overflow:hidden;flex-shrink:0;background:#eee;display:flex;align-items:center;justify-content:center}
+    .avatar img{width:100%;height:100%;object-fit:cover}
+    .meta{flex:1}
+    .meta h3{margin:0;font-size:20px}
+    .meta p{margin:6px 0;color:var(--muted)}
+    p{line-height:1.9;color:#374151}
+    .skills{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+    .chip{padding:8px 10px;border-radius:999px;background:#f3f4f6;border:1px solid #e5e7eb;font-weight:600}
+    .footer{margin-top:22px;color:var(--muted);font-size:14px}
+    @media (max-width:560px){.title{font-size:26px}.profile{flex-direction:row}.avatar{width:90px;height:90px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <button class="lang-btn" id="langToggle">EN</button>
+      <a class="back" href="#">العودة إلى الصفحة الرئيسية</a>
+    </div>
+    <main class="card" id="mainCard">
+      <h1 class="title">عن المطور</h1>
+      <div class="profile">
+        <div class="avatar">
+          <img src="profile.jpg" alt="صورة مرتضى صلاح">
+        </div>
+        <div class="meta">
+          <h3>مرتضى صلاح</h3>
+          <p>طالب في الصف الخامس الإعدادي — مهتم بالأمن السيبراني وأمن المعلومات</p>
+          <p style="color:var(--muted);font-size:13px">مدرسة المتنبي الأهلية النموذجية — السنة الدراسية 2025–2026</p>
+        </div>
+      </div>
+      <section>
+        <p>أنا <strong>مرتضى صلاح</strong>، طالب في الصف الخامس الإعدادي في مدرسة المتنبي الأهلية النموذجية للسنة الدراسية 2025–2026.<br>
+        مهتم بمجال الأمن السيبراني وأمن المعلومات، وأسعى لتطوير مهاراتي في البرمجة كأداة داعمة لهذا المجال الحيوي.</p>
+        <p>قمت بتطوير هذا الموقع إيمانًا مني بأن مدرستي قد ارتقت كثيرًا ووصلت إلى مستوى يُقارب الجامعات في جودة التعليم والاهتمام بالتميز، لذلك حرصت على أن يكون للموقع تصميم ومحتوى يليق بمستواها.</p>
+        <p>بدأت رحلتي التقنية قبل خمس سنوات، وخلالها حصلت على عدد من الشهادات المرموقة في مجال الأمن السيبراني، منها:<br>
+        SANS، GIAC، CEH، OSCP، CISSP، CISM، وSICA.<br>
+        كما نلت شهادات متقدمة في الأمن السحابي مثل AWS Security وGCP Security، إضافةً إلى شهادة في أمن الشبكات من Cisco Security.</p>
+        <div class="skills">
+          <div class="chip">HTML</div>
+          <div class="chip">CSS</div>
+          <div class="chip">JavaScript</div>
+          <div class="chip">SQL</div>
+        </div>
+        <p>أتقن HTML وCSS بدرجة ممتازة، وما زلت أتعلم وأطوّر من نفسي باستمرار، إيمانًا بأن المعرفة لا تتوقف.</p>
+        <p>إلى جانب اهتمامي بالجانب التقني، حققت إنجازًا علميًا متميزًا بحصولي على المركز الأول على مستوى بلدي، وكنت ضمن أفضل عشرة عالميًا، ويمكنكم مشاهدة ذلك في الصورة أدناه.</p>
+        <div style="text-align:center; margin-top:20px;">
+          <img src="Picsart_25-10-07_22-24-37-788.jpg" alt="مرتضى صلاح" style="max-width:90%; border-radius:16px; box-shadow:0 8px 20px rgba(0,0,0,0.3);">
+        </div>
+        <p class="footer">يسعدني تلقي أي استفسارات أو اقتراحات من زملائي المهتمين بالبرمجة والأمن السيبراني، فالتعاون طريقنا جميعًا نحو التقدم.</p>
+        <p style="margin-top:18px;color:var(--muted);font-size:14px">الاسم: <strong>مرتضى صلاح</strong></p>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
